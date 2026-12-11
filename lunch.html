@@ -22,93 +22,20 @@
     </header>
 
     <main>
-        <section>
-            <h2>Выберите суп</h2>
-            <div class="dishes">
-                <div class="dish">
-                    <img src="images/борщ.jpg" alt="Борщ">
-                    <p class="price">250 ₽</p>
-                    <p class="name">Борщ</p>
-                    <p class="weight">300 г</p>
-                    <button type="button">Добавить</button>
-                </div>
+<section>
+    <h2>Выберите суп</h2>
+    <div class="dishes" id="soups"></div>
+</section>
 
-                <div class="dish">
-                    <img src="images/куриный_суп.png" alt="Куриный суп">
-                    <p class="price">220 ₽</p>
-                    <p class="name">Куриный суп</p>
-                    <p class="weight">300 г</p>
-                    <button type="button">Добавить</button>
-                </div>
+<section>
+    <h2>Выберите главное блюдо</h2>
+    <div class="dishes" id="main-dishes"></div>
+</section>
 
-                <div class="dish">
-                    <img src="images/грибной%20суп.jpg" alt="Грибной суп">
-                    <p class="price">240 ₽</p>
-                    <p class="name">Грибной суп</p>
-                    <p class="weight">300 г</p>
-                    <button type="button">Добавить</button>
-                </div>
-            </div>
-        </section>
-
-        <section>
-            <h2>Выберите главное блюдо</h2>
-            <div class="dishes">
-                <div class="dish">
-                    <img src="images/котлета_с_пюре.png" alt="Котлета с пюре">
-                    <p class="price">320 ₽</p>
-                    <p class="name">Куриная котлета с пюре</p>
-                    <p class="weight">350 г</p>
-                    <button type="button">Добавить</button>
-                </div>
-
-                <div class="dish">
-                    <img src="images/Паста%20с%20овощами.jpg" alt="Паста с овощами">
-                    <p class="price">290 ₽</p>
-                    <p class="name">Паста с овощами</p>
-                    <p class="weight">280 г</p>
-                    <button type="button">Добавить</button>
-                </div>
-
-                <div class="dish">
-                    <img src="images/гречка%20с%20грибами.jpg" alt="Гречка с грибами">
-                    <p class="price">210 ₽</p>
-                    <p class="name">Гречка с грибами</p>
-                    <p class="weight">250 г</p>
-                    <button type="button">Добавить</button>
-                </div>
-            </div>
-        </section>
-
-        <section>
-            <h2>Выберите напиток</h2>
-            <div class="dishes">
-                <div class="dish">
-                    <img src="images/апельсиновый%20сок.jpg" alt="Апельсиновый сок">
-                    <p class="price">120 ₽</p>
-                    <p class="name">Апельсиновый сок</p>
-                    <p class="weight">300 мл</p>
-                    <button type="button">Добавить</button>
-                </div>
-
-                <div class="dish">
-                    <img src="images/яблочный%20сок.jpg" alt="Яблочный сок">
-
-                    <p class="price">90 ₽</p>
-                    <p class="name">Яблочный сок</p>
-                    <p class="weight">300 мл</p>
-                    <button type="button">Добавить</button>
-                </div>
-
-                <div class="dish">
-                    <img src="images/морковный%20сок.jpg" alt="Морковный сок">
-                    <p class="price">110 ₽</p>
-                    <p class="name">Морковный сок</p>
-                    <p class="weight">300 мл</p>
-                    <button type="button">Добавить</button>
-                </div>
-            </div>
-        </section>
+<section>
+    <h2>Выберите напиток</h2>
+    <div class="dishes" id="drinks"></div>
+</section>
         <section class="order">
     <h2>Сделать заказ</h2>
 
@@ -116,34 +43,29 @@
         <div class="order-columns">
             <div class="order-column">
                 <h3>Ваш заказ</h3>
+                <p id="empty-order">Ничего не выбрано</p>
 
-                <label for="soup">Суп</label>
-                <select id="soup" name="soup">
-                    <option value="">Выберите суп</option>
-                    <option>Борщ</option>
-                    <option>Куриный суп</option>
-                    <option>Грибной суп</option>
-                </select>
+<div id="selected-dishes" hidden>
+    <p><strong>Суп</strong></p>
+    <p id="selected-soup">Блюдо не выбрано</p>
 
-                <label for="dish">Главное блюдо</label>
-                <select id="dish" name="dish">
-                    <option value="">Выберите главное блюдо</option>
-                    <option>Куриная котлета с пюре</option>
-                    <option>Паста с овощами</option>
-                    <option>Гречка с грибами</option>
-                </select>
+    <p><strong>Главное блюдо</strong></p>
+    <p id="selected-main">Блюдо не выбрано</p>
 
-                <label for="drink">Напиток</label>
-                <select id="drink" name="drink">
-                    <option value="">Выберите напиток</option>
-                    <option>Апельсиновый сок</option>
-                    <option>Яблочный сок</option>
-                    <option>Морковный сок</option>
-                </select>
+    <p><strong>Напиток</strong></p>
+    <p id="selected-drink">Напиток не выбран</p>
 
-                <label for="comment">Комментарии к заказу</label>
-                <textarea id="comment" name="comment" rows="5"></textarea>
-            </div>
+    <p><strong>Стоимость заказа</strong></p>
+    <p id="total-price">0 ₽</p>
+</div>
+
+<input type="hidden" name="soup" id="soup">
+<input type="hidden" name="dish" id="dish">
+<input type="hidden" name="drink" id="drink">
+
+<label for="comment">Комментарии к заказу</label>
+<textarea id="comment" name="comment" rows="5"></textarea>
+</div>
 
             <div class="order-column">
                 <h3>Ваши данные</h3>
@@ -204,5 +126,13 @@
             <a href="tel:+79640597782">+7 (964) 059-77-82</a>
         </p>
     </footer>
+
+    <script src="dishes.js"></script>
+<script src="menu.js"></script>
+
+
+
 </body>
 </html>
+
+<script src="order.js"></script>

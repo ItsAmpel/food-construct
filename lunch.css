@@ -158,3 +158,16 @@
         max-width: 400px;
     }
 }
+
+.dish.selected {
+    border-color: tomato;
+}
+
+#selected-dishes p {
+    margin: 5px 0;
+}
+
+#total-price {
+    font-size: 22px;
+    font-weight: 500;
+}
