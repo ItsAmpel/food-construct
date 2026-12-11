@@ -1,0 +1,43 @@
+body {
+    color: black;
+    background: white;
+    font-size: 12pt;
+    display: block;
+}
+
+nav,
+button,
+form {
+    display: none;
+}
+
+header,
+main,
+footer {
+    padding: 10px;
+}
+
+.dishes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.dish {
+    filter: none;
+    border: 1px solid gray;
+    padding: 10px;
+    break-inside: avoid;
+}
+
+.order {
+    display: none;
+}
+
+footer {
+    background: white;
+    color: black;
+}
+
+footer a {
+    color: black;
+}

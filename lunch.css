@@ -1,0 +1,160 @@
+.dishes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    border-radius: 35px;
+    cursor: pointer;
+    background-color: white;
+    border: 2px solid transparent;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+}
+
+.dish:hover {
+    border-color: tomato;
+}
+
+.dish img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 35px;
+}
+
+.dish .price {
+    font-size: 22px;
+    margin: 15px 0 5px;
+}
+
+.dish .name {
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+.dish .weight {
+    color: gray;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.dish button {
+    background-color: #f1eee9;
+    margin-top: 10px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.dish:hover button {
+    background-color: tomato;
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .dishes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dishes {
+        grid-template-columns: 1fr;
+    }
+
+    main section h2 {
+        text-align: center;
+    }
+}
+
+.order h2 {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.order-columns {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.order-column {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    gap: 10px;
+}
+
+.order-column h3 {
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.order-column input:not([type="checkbox"]):not([type="radio"]),
+.order-column select,
+.order-column textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.order-column fieldset {
+    border: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.order-column fieldset label {
+    display: block;
+    margin-top: 8px;
+}
+
+.order-column small {
+    font-style: italic;
+}
+
+.order-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.order-buttons button {
+    flex: 1;
+    padding: 10px;
+    background-color: #f1eee9;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.order-buttons button:hover {
+    background-color: tomato;
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .order-columns {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .order-columns {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .order-column {
+        width: 100%;
+        max-width: 400px;
+    }
+}
